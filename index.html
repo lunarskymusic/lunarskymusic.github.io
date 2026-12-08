@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lunar Sky Music · Plugins VST &amp; musique</title>
+  <meta name="description" content="Lunar Sky Music : plugins VST et musique sous un ciel étoilé.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#accueil" class="logo"><span class="moon"></span>Lunar Sky Music</a>
+    <nav>
+      <a href="#plugins">Plugins</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="big-moon" aria-hidden="true"></div>
+      <h1>Lunar Sky Music</h1>
+      <p class="tagline">Des sons venus d'un ciel étoilé.<br>Plugins VST pour créer votre musique.</p>
+      <a href="#plugins" class="btn">Découvrir les plugins</a>
+    </section>
+
+    <section id="plugins">
+      <h2>Les plugins</h2>
+      <p class="intro">Chaque plugin est fait avec soin, pour Windows et Mac (VST3).</p>
+
+      <!-- ===== PLUGIN : copier ce bloc <article> pour ajouter un nouveau plugin ===== -->
+      <article class="plugin">
+        <div class="plugin-visual">
+          <img src="assets/plugin-placeholder.svg" alt="Visuel du plugin (bientôt)">
+          <span class="badge">Bientôt disponible</span>
+        </div>
+        <div class="plugin-info">
+          <h3>Premier plugin</h3>
+          <p class="plugin-type">Nom et description à venir</p>
+          <p>Le premier plugin Lunar Sky Music est en préparation. Revenez bientôt pour l'écouter et le télécharger !</p>
+
+          <div class="demo">
+            <!-- Démo YouTube : remplacer VIDEO_ID par l'identifiant de la vidéo puis retirer le commentaire
+            <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Démo du plugin" allowfullscreen></iframe>
+            -->
+            <!-- Démo audio : mettre un fichier dans assets/ puis retirer le commentaire
+            <audio controls src="assets/demo.mp3"></audio>
+            -->
+            <div class="demo-placeholder">🎧 Démo audio / vidéo bientôt</div>
+          </div>
+
+          <div class="buy">
+            <span class="price">Prix : à venir</span>
+            <a href="https://ko-fi.com/lunarskymusic" class="btn btn-disabled" aria-disabled="true" target="_blank" rel="noopener">Acheter</a>
+          </div>
+        </div>
+      </article>
+      <!-- ===== FIN DU PLUGIN ===== -->
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Lunar Sky Music, c'est un projet d'artiste et de créateur de plugins audio. La nuit, les étoiles et la lune inspirent chaque son : des outils simples, beaux et musicaux pour les producteurs.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Une question, une idée, un problème avec un plugin ? Écrivez-moi :</p>
+      <p><a href="https://ko-fi.com/lunarskymusic" class="btn" target="_blank" rel="noopener">Me contacter sur Ko-fi</a></p>
+      <!-- Pour ajouter un e-mail : <p><a href="mailto:contact@lunarskymusic.com">contact@lunarskymusic.com</a></p> -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Lunar Sky Music · lunarskymusic.com</p>
+  </footer>
+
+  <script src="stars.js"></script>
+</body>
+</html>

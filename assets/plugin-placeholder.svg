@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2366"/><stop offset="1" stop-color="#070b1f"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="1.5"/><circle cx="120" cy="80" r="1"/><circle cx="330" cy="50" r="1.5"/><circle cx="290" cy="240" r="1"/><circle cx="60" cy="230" r="1.2"/><circle cx="370" cy="160" r="1"/></g>
+  <circle cx="200" cy="130" r="45" fill="#f4d58d"/><circle cx="222" cy="115" r="40" fill="#141c52"/>
+  <g fill="none" stroke="#8f7cff" stroke-width="3"><circle cx="110" cy="230" r="22"/><circle cx="200" cy="230" r="22"/><circle cx="290" cy="230" r="22"/></g>
+  <text x="200" y="285" text-anchor="middle" fill="#a9b2d9" font-family="sans-serif" font-size="14">Visuel à venir</text>
+</svg>
