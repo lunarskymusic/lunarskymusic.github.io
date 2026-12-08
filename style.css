@@ -132,3 +132,11 @@ h2 { letter-spacing: .15em; text-transform: uppercase; font-size: 1.4rem; font-w
 .hero-quote { font-style: italic; color: #ccc; margin: -1rem 0 2rem; letter-spacing: .05em; }
 .bio-lead { font-size: 1.25rem; color: #f2f2f2 !important; line-height: 1.5; }
 .bio-quote { font-style: italic; border-left: 2px solid #f2f2f2; padding-left: 1rem; }
+
+/* ===== Musique d'abord ===== */
+.player { margin-bottom: 1.5rem; }
+.player iframe { width: 100%; height: 400px; border: 0; border-radius: 4px; }
+.player.video iframe { height: auto; aspect-ratio: 16/9; }
+.more a, .support a { color: #f2f2f2; }
+#creations p, .support { color: var(--muted); max-width: 650px; }
+.soon { display: inline-block; margin-top: 1rem; padding: .3rem .9rem; border: 1px solid #555; border-radius: 4px; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #aaa !important; }
