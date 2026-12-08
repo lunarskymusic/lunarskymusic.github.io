@@ -84,3 +84,8 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .9re
   .plugin { grid-template-columns: 1fr; }
   .nav nav a { margin-left: 1rem; }
 }
+
+.btn-small { padding: .4rem 1rem; font-size: .9rem; color: #fff !important; }
+.btn-kofi { background: linear-gradient(135deg, #f4d58d, #e8a85c); color: var(--night); }
+.btn-kofi:hover { box-shadow: 0 6px 25px rgba(244,213,141,.5); }
+footer p { margin-bottom: 1rem; }
