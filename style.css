@@ -169,3 +169,4 @@ button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-siz
 .show .show-date { color: #f2f2f2; font-weight: 600; letter-spacing: .03em; }
 .concerts-banner { margin: 0 0 1.5rem; }
 .concerts-banner img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 4px; display: block; }
+.player.reel iframe { aspect-ratio: 9 / 16; max-height: 640px; max-width: 360px; display: block; margin: 0 auto; }
