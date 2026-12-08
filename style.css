@@ -157,3 +157,5 @@ h2 { letter-spacing: .15em; text-transform: uppercase; font-size: 1.4rem; font-w
   background: url("assets/lune.jpg") center / contain no-repeat;
   opacity: .35; mix-blend-mode: screen;
 }
+.gallery a.wide { grid-column: span 2; aspect-ratio: 2 / 1; }
+@media (max-width: 600px) { .gallery a.wide { grid-column: auto; aspect-ratio: 1; } }
