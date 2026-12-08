@@ -22,3 +22,12 @@ function draw() {
 addEventListener('resize', resize);
 resize(); draw();
 document.getElementById('year').textContent = new Date().getFullYear();
+// Galerie : bouton "Voir plus"
+const g = document.querySelector('.gallery'), vb = document.getElementById('voir-plus');
+if (g && vb) {
+  if (g.children.length <= 12) vb.remove();
+  vb.addEventListener('click', () => {
+    const open = g.classList.toggle('collapsed');
+    vb.textContent = open ? 'Voir plus de photos' : 'Voir moins';
+  });
+}

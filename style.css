@@ -159,3 +159,6 @@ h2 { letter-spacing: .15em; text-transform: uppercase; font-size: 1.4rem; font-w
 }
 .gallery a.wide { grid-column: span 2; aspect-ratio: 2 / 1; }
 @media (max-width: 600px) { .gallery a.wide { grid-column: auto; aspect-ratio: 1; } }
+.gallery.collapsed a:nth-child(n+13) { display: none; }
+.more-wrap { text-align: center; margin-top: 1.5rem; }
+button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-size: .85rem; }
