@@ -31,3 +31,12 @@ if (g && vb) {
     vb.textContent = open ? 'Voir plus de photos' : 'Voir moins';
   });
 }
+// Clips : bouton "Voir plus"
+const cl = document.querySelector('.clips'), cb = document.getElementById('voir-plus-clips');
+if (cl && cb) {
+  if (cl.children.length <= 4) cb.remove();
+  cb.addEventListener('click', () => {
+    const closed = cl.classList.toggle('collapsed');
+    cb.textContent = closed ? 'Voir plus de clips' : 'Voir moins';
+  });
+}
