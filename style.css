@@ -162,3 +162,8 @@ h2 { letter-spacing: .15em; text-transform: uppercase; font-size: 1.4rem; font-w
 .gallery.collapsed a:nth-child(n+13) { display: none; }
 .more-wrap { text-align: center; margin-top: 1.5rem; }
 button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-size: .85rem; }
+.shows { display: grid; gap: 1rem; }
+.show { display: flex; gap: 1.2rem; align-items: center; padding: 1rem; border: 1px solid rgba(255,255,255,.1); border-radius: 4px; background: rgba(255,255,255,.03); }
+.show img { width: 90px; height: 90px; object-fit: cover; border-radius: 3px; display: block; }
+.show p { margin: 0; color: var(--muted); }
+.show .show-date { color: #f2f2f2; font-weight: 600; letter-spacing: .03em; }
