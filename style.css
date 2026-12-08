@@ -89,3 +89,10 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .9re
 .btn-kofi { background: linear-gradient(135deg, #f4d58d, #e8a85c); color: var(--night); }
 .btn-kofi:hover { box-shadow: 0 6px 25px rgba(244,213,141,.5); }
 footer p { margin-bottom: 1rem; }
+
+.socials { display: flex; gap: 1rem; margin: 0 0 1.5rem; }
+footer .socials { justify-content: center; }
+.socials a { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); transition: background .2s, transform .2s; }
+.socials a:hover { background: var(--violet); transform: translateY(-2px); }
+.socials svg { width: 22px; height: 22px; fill: var(--text); }
