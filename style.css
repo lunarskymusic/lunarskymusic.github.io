@@ -167,3 +167,5 @@ button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-siz
 .show img { width: 90px; height: 90px; object-fit: cover; border-radius: 3px; display: block; }
 .show p { margin: 0; color: var(--muted); }
 .show .show-date { color: #f2f2f2; font-weight: 600; letter-spacing: .03em; }
+.concerts-banner { margin: 0 0 1.5rem; }
+.concerts-banner img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 4px; display: block; }
