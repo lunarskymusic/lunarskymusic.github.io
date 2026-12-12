@@ -172,5 +172,5 @@ button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-siz
 .player.reel iframe { aspect-ratio: 9 / 16; max-height: 640px; max-width: 360px; display: block; margin: 0 auto; }
 .clips.collapsed > .player:nth-child(n+5) { display: none; }
 
-/* Police du titre : Orbitron */
-.hero h1 { font-family: "Orbitron", system-ui, sans-serif; font-weight: 400; letter-spacing: .2em; }
+/* Police du titre : Audiowide */
+.hero h1 { font-family: "Audiowide", system-ui, sans-serif; font-weight: 400; letter-spacing: .2em; }
