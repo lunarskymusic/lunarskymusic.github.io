@@ -174,3 +174,4 @@ button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-siz
 
 /* Police du titre : Audiowide */
 .hero h1 { font-family: "Audiowide", system-ui, sans-serif; font-weight: 400; letter-spacing: .2em; }
+.logo { font-family: "Audiowide", system-ui, sans-serif; font-weight: 400; }
