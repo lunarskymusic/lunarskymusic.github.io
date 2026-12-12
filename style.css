@@ -171,3 +171,6 @@ button.btn { border: 1px solid #f2f2f2; cursor: pointer; font: inherit; font-siz
 .concerts-banner img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 4px; display: block; }
 .player.reel iframe { aspect-ratio: 9 / 16; max-height: 640px; max-width: 360px; display: block; margin: 0 auto; }
 .clips.collapsed > .player:nth-child(n+5) { display: none; }
+
+/* Police du titre (choix 1 : Orbitron) */
+.hero h1 { font-family: "Orbitron", system-ui, sans-serif; font-weight: 400; letter-spacing: .2em; }
